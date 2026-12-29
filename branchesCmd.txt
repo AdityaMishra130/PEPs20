@@ -1,0 +1,18 @@
+Cmds for branchs-----:
+
+list branches -- git branch
+create a branch -- git branch feature-navbar
+create + switch -- git switch -c feature-navbar
+switch branch -- git switch main
+rename branch -- git branch -m old-name new-name
+delete merged branch -- git branch -d feature-navbar
+force delete -- git branch -D experiment
+
+Fast-forward merge -- there aare 3 conditns are there, 
+1. the feature branch is created from the main branch.
+2. The feature branch recieves new commits.
+3. The main branch doesn't recieve any independent new commits in mean time.
+
+Three Way Merge::---
+Conclusion::  When the two dev work independently on the diff branches both make commits
+		git combines there work using three way merge
