@@ -1,0 +1,11 @@
+Create a one scenario and implement the question--!
+
+Aman is working on the main branch. He creates a new branch named feature-login 
+implement user login functionality
+he Completes the login feature and commits the changes. During this development 
+no other developer makes any new commits to the main branch.
+ANSWER THE FOLLOWING--
+1.) Which type of git merge will be performed when Aman merges feature-login into main?
+2.) Write the Git cmds to create the feature branch, add changes, commit them and merge the branch into main
+3.) Explain why Git performs this type of merge.
+4.) Will git create a new merge commit? Justify Your Answer.
